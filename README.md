@@ -19,6 +19,14 @@ NEXUS combines:
 
 ---
 
+## 🌐 Live Website
+
+Explore the deployed NEXUS AI – Smart Blind Stick website:
+
+🔗 **[Visit NEXUS AI – Smart Blind Stick](https://smart-blind-stick-nexus.vercel.app/)**
+
+---
+
 ## 🛠️ Technology Stack
 
 ### Frontend
